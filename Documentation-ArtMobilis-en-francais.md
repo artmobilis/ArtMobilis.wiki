@@ -9,6 +9,9 @@ Développé collaborativement par plusieurs développeurs, graphistes et artiste
 [[Revue de presse|fr-revue-de-presse]]
 
 # Technique
+## Cahier des charges
+[[Description de l'application||Description de l'application]]
+
 ## Dépots github du projet
 
 ### Dépot central
