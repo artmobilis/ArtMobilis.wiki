@@ -10,7 +10,7 @@ Développé collaborativement par plusieurs développeurs, graphistes et artiste
 
 # Technique
 ## Cahier des charges
-[[Description de l'application||fr-application-description]]
+[[Description de l'application|fr-application-description]]
 
 ## Dépots github du projet
 
