@@ -17,6 +17,7 @@ Développé collaborativement par plusieurs développeurs, graphistes et artiste
 
 ## Bonnes pratiques
 [[Workflow git|fr-workflow-git]]
+[[Standards de programmation|fr-standards-programmation]]
 
 ## Documents relatifs aux ateliers
 * N°1 : 11-13/Mai 2015
