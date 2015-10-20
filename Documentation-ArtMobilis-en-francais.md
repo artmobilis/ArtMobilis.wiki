@@ -12,6 +12,8 @@ Développé collaborativement par plusieurs développeurs, graphistes et artiste
 ## Cahier des charges
 [[Description de l'application|fr-application-description]]
 
+[[Terminologie|fr-terminologie]]
+
 ## Dépots github du projet
 [[Dépots github du projet|fr-depots-github]]
 
