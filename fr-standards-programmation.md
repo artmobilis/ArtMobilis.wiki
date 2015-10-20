@@ -14,3 +14,6 @@ Nous utilisons 2 espaces et non pas la tabulation.
 
 ## Fichiers IDE
 Tout fichier ou dossier relatif à un IDE doit être ignoré par git en utilisant le .gitignore
+
+## Formats d'encodage des fichiers
+Tous les fichiers texte doivent être encodés en UTF-8 sans BOM
