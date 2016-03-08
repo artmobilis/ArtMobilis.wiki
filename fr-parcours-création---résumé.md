@@ -2,7 +2,8 @@ Un parcours consiste en une liste de POI, et chaque POI est une liste de canaux 
 
 
 I) Configurer les ressources
-  1 - Placer les ressources des contenus dans leurs répertoires correspondants:
+  
+1 - Placer les ressources des contenus dans leurs répertoires correspondants:
     images, videos, models, sounds, shaders
 
   2 - Configurer les objects 3D dans le fichier contents_objects.json
