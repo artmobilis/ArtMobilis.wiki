@@ -10,5 +10,6 @@ var _debugMatches=true; dans JourneySceneSvc.js dans la librairie [ArtMobilis-js
  * En haut à gauche: les images floutées correspondant à chaque niveau et les coins matché en bleu
  * Les segments liant les coins matchés en bleu
  * En bas à droite: le résultat d'apprentissage, les différents niveaux d'image et les coins détectés par ordre d'importance (rouge: coin fort, vert coin plus faible)
+ * En bas à droite: les temps de calcul
 5. Voici une autre capture d'écran avec marqueur d'image plus loin pour voir l'effet des niveaux
 ![](https://github.com/artmobilis/ArtMobilis/blob/master/images/ExempleFar.jpg)
